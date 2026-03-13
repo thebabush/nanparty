@@ -1,0 +1,13 @@
+[project]
+name = "nanparty"
+version = "0.1.0"
+description = "MIDI-controlled Nanlite PavoTube II 6C RGB lights over BLE mesh"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bleak>=2.1.1",
+    "cryptography>=46.0.5",
+    "mido>=1.3.3",
+    "pycryptodome>=3.23.0",
+    "pygame>=2.6.1",
+]

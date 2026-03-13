@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# Firmware / IDA (don't commit proprietary binaries)
+reversing/
+
+# Device-specific secrets
+mesh_keys.json
+.mesh_seq
+
+# OS
+.DS_Store
